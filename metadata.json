@@ -1,0 +1,6 @@
+{
+  "name": "Feedback Wall Application",
+  "description": "A full-stack Workshop Feedback Wall application with Express REST APIs, in-memory data store, and interactive React frontend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
